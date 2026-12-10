@@ -10,5 +10,8 @@
     "discord.js": "^14.27.0",
     "pm2": "^7.0.4",
     "sqlite3": "^6.0.1"
+  },
+  "allowScripts": {
+    "sqlite3@6.0.1": true
   }
 }
